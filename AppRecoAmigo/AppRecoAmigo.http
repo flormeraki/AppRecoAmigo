@@ -1,0 +1,6 @@
+@AppRecoAmigo_HostAddress = http://localhost:5204
+
+GET {{AppRecoAmigo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
